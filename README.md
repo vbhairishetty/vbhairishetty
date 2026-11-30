@@ -152,9 +152,7 @@ A free, open-source, self-hosted tool to help people **compare employer health p
 <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white"/>
 &nbsp;
 
-<br/>
-
---
+---
 
 ### StreamFlow: Event-Driven Analytics Pipeline
 
@@ -168,9 +166,7 @@ An event-driven, distributed **microservices backend** that ingests, buffers, an
 <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white"/>
 &nbsp;
 
-<br/>
-
---
+---
 
 ### StartupScope AI: Intelligent Job Discovery Platform
 
@@ -185,9 +181,7 @@ An automated **Python data pipeline** that scrapes, cleans, and ingests **2,000+
 <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white"/>
 &nbsp;
 
-<br/>
-
---
+---
 
 ### Compass 360: Discussion Management System
 
