@@ -154,6 +154,8 @@ A free, open-source, self-hosted tool to help people **compare employer health p
 
 <br/>
 
+--
+
 ### StreamFlow: Event-Driven Analytics Pipeline
 
 An event-driven, distributed **microservices backend** that ingests, buffers, and processes real-time user activity logs with **Apache Kafka**. A fault-tolerant **producer-consumer pipeline** into **PostgreSQL** prevents message loss and cut processing latency by **30%**, with builds, unit tests, and deployments automated through **Docker** and a **GitHub Actions** CI/CD pipeline.
@@ -167,6 +169,8 @@ An event-driven, distributed **microservices backend** that ingests, buffers, an
 &nbsp;
 
 <br/>
+
+--
 
 ### StartupScope AI: Intelligent Job Discovery Platform
 
@@ -182,6 +186,8 @@ An automated **Python data pipeline** that scrapes, cleans, and ingests **2,000+
 &nbsp;
 
 <br/>
+
+--
 
 ### Compass 360: Discussion Management System
 
