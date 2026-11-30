@@ -22,8 +22,7 @@ I spend most of my time where **distributed backend architecture** meets **agent
 
 **A few things about me:**
 
-- Currently building a **distributed multi-agent tutoring platform** with a Supervisor-Worker architecture
-- Building **[Cairn](https://github.com/vbhairishetty/cairn)** on the side: an open-source, self-hosted tool that helps people compare employer health plans (v0.1.0 planned for Dec 2026)
+- Currently building **[Cairn](https://github.com/vbhairishetty/cairn)** : an open-source, self-hosted tool that helps people compare employer health plans
 - Interested in **event-driven architectures**, fault-tolerant pipelines, and reliable distributed systems
 - Comfortable with code reviews, testing, CI/CD, and validating AI-generated code before it ships
 - **Dean's List**, **Sun Award**, **Adobe Student Ambassador**, and active in the Software Developer Association and Women in Computer Science
